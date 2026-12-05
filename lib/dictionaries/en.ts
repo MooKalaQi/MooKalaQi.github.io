@@ -47,6 +47,19 @@ export const en: Dict = {
     educationLabel: "education",
     experience: [
       {
+        company: "Metrapp",
+        url: "http://metrapp.ir",
+        place: "Tehran · Freelance",
+        role: "Full-Stack Developer",
+        period: "Oct 2026 — present",
+        points: [
+          "Designed and built a woodworking workshop's website end to end: an MDF sheet and hardware shop, cabinet design, and build-and-install requests, in Persian (RTL).",
+          "Frontend in React Router with server-side rendering, TypeScript and Tailwind CSS; API in Python with FastAPI, SQLAlchemy and PostgreSQL.",
+          "Built OTP phone sign-in, a server-side cart and checkout, a price calculator with a live kitchen sketch, and an admin panel for orders, products and the call queue.",
+          "Covered it with over 1,000 automated tests (Vitest, pytest, Playwright) and shipped it with Docker and Kamal.",
+        ],
+      },
+      {
         company: "Taxmaro",
         place: "Berlin · Remote",
         role: "Frontend Developer",
@@ -60,8 +73,9 @@ export const en: Dict = {
       },
     ],
     skills: [
-      { group: "Frontend", items: ["Vue.js", "Vue 3 Composition API", "TypeScript", "Vuetify"] },
-      { group: "Testing", items: ["Playwright", "E2E Testing"] },
+      { group: "Frontend", items: ["Vue.js", "Vue 3 Composition API", "React", "React Router", "TypeScript", "Tailwind CSS", "Vuetify"] },
+      { group: "Backend", items: ["Python", "FastAPI", "SQLAlchemy", "PostgreSQL"] },
+      { group: "Testing", items: ["Playwright", "Vitest", "E2E Testing"] },
       { group: "Tooling", items: ["Docker", "Git", "Terminal"] },
       { group: "Languages", items: ["Persian — native", "English — fluent", "German — intermediate"] },
     ],

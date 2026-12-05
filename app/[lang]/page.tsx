@@ -1,4 +1,4 @@
-import { AtSign } from "lucide-react";
+import { ArrowUpRight, AtSign } from "lucide-react";
 import { ScrollMorph } from "@/components/animations/scroll-morph";
 import { TextReveal } from "@/components/animations/text-reveal";
 import { CoffeeModal } from "@/components/coffee-modal";
@@ -127,7 +127,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             <h3 className="section__subhead mt-14 mb-6 text-xs tracking-[0.2em] text-muted-foreground">
               [ {about.experienceLabel} ]
             </h3>
-            <div className="experience">
+            <div className="experience space-y-4">
               {about.experience.map((job) => (
                 <article
                   key={job.company}
@@ -135,7 +135,19 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                 >
                   <div className="experience__head flex flex-wrap items-baseline justify-between gap-2">
                     <h4 className="experience__company text-lg font-bold">
-                      {job.company}
+                      {job.url ? (
+                        <a
+                          href={job.url}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="experience__link inline-flex items-center gap-1 underline decoration-brand/40 underline-offset-4 transition-colors hover:decoration-brand"
+                        >
+                          {job.company}
+                          <ArrowUpRight aria-hidden className="experience__link-icon size-4 text-brand rtl:-scale-x-100" />
+                        </a>
+                      ) : (
+                        job.company
+                      )}
                       <span className="experience__place ms-2 text-sm font-normal text-muted-foreground">
                         {job.place}
                       </span>
@@ -164,7 +176,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             </h3>
             <div className="skills grid gap-4 sm:grid-cols-2">
               {about.skills.map((s) => (
-                <div key={s.group} className="skills__group rounded-xl border border-border p-5">
+                <div key={s.group} className="skills__group rounded-xl border border-border p-5 sm:last:odd:col-span-2">
                   <p className="skills__group-title mb-3 text-sm font-semibold">{s.group}</p>
                   <ul className="skills__list flex flex-wrap gap-2">
                     {s.items.map((i) => (

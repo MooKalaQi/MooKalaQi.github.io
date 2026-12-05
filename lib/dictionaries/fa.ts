@@ -45,6 +45,19 @@ export const fa = {
     educationLabel: "تحصیلات",
     experience: [
       {
+        company: "متراپ",
+        url: "http://metrapp.ir",
+        place: "تهران · فریلنس",
+        role: "توسعه‌دهنده‌ی فول‌استک",
+        period: "مهر ۱۴۰۵ — اکنون",
+        points: [
+          "طراحی و ساخت کامل سایت یک کارگاه چوب، از صفر تا انتشار: فروشگاه ورق MDF و یراق‌آلات، طراحی کابینت و ثبت درخواست ساخت و نصب.",
+          "فرانت‌اند با React Router (رندر سمت سرور)، تایپ‌اسکریپت و Tailwind CSS؛ API با پایتون، FastAPI، SQLAlchemy و PostgreSQL.",
+          "ورود با کد یک‌بارمصرف پیامکی، سبد خرید و پرداخت سمت سرور، ماشین‌حساب قیمت با طرح زنده‌ی آشپزخانه و پنل مدیریت برای سفارش‌ها، محصولات و صف تماس‌ها.",
+          "پوشش با بیش از هزار تست خودکار (Vitest، pytest و Playwright) و استقرار با Docker و Kamal.",
+        ],
+      },
+      {
         company: "تکسمارو",
         place: "برلین · دورکاری",
         role: "توسعه‌دهنده‌ی فرانت‌اند",
@@ -58,8 +71,9 @@ export const fa = {
       },
     ],
     skills: [
-      { group: "فرانت‌اند", items: ["Vue.js", "Vue 3 Composition API", "TypeScript", "Vuetify"] },
-      { group: "تست", items: ["Playwright", "E2E Testing"] },
+      { group: "فرانت‌اند", items: ["Vue.js", "Vue 3 Composition API", "React", "React Router", "TypeScript", "Tailwind CSS", "Vuetify"] },
+      { group: "بک‌اند", items: ["Python", "FastAPI", "SQLAlchemy", "PostgreSQL"] },
+      { group: "تست", items: ["Playwright", "Vitest", "E2E Testing"] },
       { group: "ابزار", items: ["Docker", "Git", "Terminal"] },
       { group: "زبان", items: ["فارسی — مادری", "انگلیسی — مسلط", "آلمانی — متوسط"] },
     ],
