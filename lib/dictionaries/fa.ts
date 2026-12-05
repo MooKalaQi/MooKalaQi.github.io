@@ -49,7 +49,7 @@ export const fa = {
         url: "http://metrapp.ir",
         place: "تهران · فریلنس",
         role: "توسعه‌دهنده‌ی فول‌استک",
-        period: "مهر ۱۴۰۵ — اکنون",
+        period: "مهر ۱۴۰۵ — دی ۱۴۰۵",
         points: [
           "طراحی و ساخت کامل سایت یک کارگاه چوب، از صفر تا انتشار: فروشگاه ورق MDF و یراق‌آلات، طراحی کابینت و ثبت درخواست ساخت و نصب.",
           "فرانت‌اند با React Router (رندر سمت سرور)، تایپ‌اسکریپت و Tailwind CSS؛ API با پایتون، FastAPI، SQLAlchemy و PostgreSQL.",

@@ -51,7 +51,7 @@ export const en: Dict = {
         url: "http://metrapp.ir",
         place: "Tehran · Freelance",
         role: "Full-Stack Developer",
-        period: "Oct 2026 — present",
+        period: "Oct 2026 — Dec 2026",
         points: [
           "Designed and built a woodworking workshop's website end to end: an MDF sheet and hardware shop, cabinet design, and build-and-install requests, in Persian (RTL).",
           "Frontend in React Router with server-side rendering, TypeScript and Tailwind CSS; API in Python with FastAPI, SQLAlchemy and PostgreSQL.",
